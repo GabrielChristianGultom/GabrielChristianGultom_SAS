@@ -1,0 +1,88 @@
+/* Atur ulang gaya dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #007bff; /* Biru khas olahraga */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Gaya untuk Kartu Skor */
+.card {
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* Gaya untuk Daftar Pertandingan */
+#daftar-pertandingan {
+    list-style: none;
+    padding: 0;
+}
+
+#daftar-pertandingan li {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#daftar-pertandingan li:last-child {
+    border-bottom: none;
+}
+
+.match-info {
+    flex-grow: 1;
+}
+
+.match-time {
+    background-color: #28a745; /* Hijau */
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
